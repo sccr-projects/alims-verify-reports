@@ -1,7 +1,11 @@
-# ALiMS DEV · Lulus
+# ALiMS DEV · Gagal
 
-GitHub Actions run **#46367190204** · commit `974bd5af9529`
+GitHub Actions run **#46595544434** · commit `ec352282e29d`
 
-**797 lulus · 0 gagal/error · 0 dilewati.**
+**802 lulus · 1 gagal/error · 0 dilewati.**
 
-<!-- actions-run=46367190204 final=1 -->
+## Tes yang gagal
+
+- `CatalogAdministrationTest::test_field_filter_is_scoped_and_reports_only_matching_records` — ExpectationFailedException — detail nilai dan stack trace tersedia di log privat.
+
+<!-- actions-run=46595544434 final=1 -->
