@@ -1,7 +1,7 @@
-# ALiMS DEV · Lulus
+# ALiMS DEV · Gagal
 
-GitHub Actions run **#47497711988** · commit `b68c93e37331`
+GitHub Actions run **#47508140683** · commit `8ab90d7b938d`
 
-**872 lulus · 0 gagal/error · 0 dilewati.**
+Verify berhenti tanpa kegagalan tes yang tercatat di JUnit. Periksa langkah setup, perintah tes, atau build frontend di GitHub Actions.
 
-<!-- actions-run=47497711988 final=1 -->
+<!-- actions-run=47508140683 final=1 -->
