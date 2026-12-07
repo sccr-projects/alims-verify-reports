@@ -1,7 +1,11 @@
-# ALiMS DEV · Lulus
+# ALiMS DEV · Gagal
 
-GitHub Actions run **#47629044488** · commit `cf92eb49ba68`
+GitHub Actions run **#47733030034** · commit `3e18d8d1f244`
 
-**887 lulus · 0 gagal/error · 0 dilewati.**
+**887 lulus · 1 gagal/error · 0 dilewati.**
 
-<!-- actions-run=47629044488 final=1 -->
+## Tes yang gagal
+
+- `CataloguingDetailsTest::test_item_inventory_details_round_trip` — Pemeriksaan isi respons atau koleksi gagal.
+
+<!-- actions-run=47733030034 final=1 -->
